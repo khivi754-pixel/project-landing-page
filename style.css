@@ -16,23 +16,44 @@ body {
 .title {
     font-size: 24px;
     color: #F9FAF8;
+    margin-left: 10px;
+    margin-top: 18px;
+}
+
+.header {
+   display: flex;
+   justify-content: space-between;
 }
 
 li {
     list-style-type: none;
-    display: inline;
+    display:inline-flex;
+    margin-top: 0;
+    margin-right: 20px;
 }
 
-.header {
+.section-one {
     display: flex;
-    flex-direction: column;
-    padding: 20px;
+    padding: 70px;
+    justify-content: space-between;
+    gap: 50px;
 }
 
 .sub-one {
     font-size: 48px;
     font-weight: 900;
     color: #F9FAF8;
+}
+
+button {
+    background-color: #3882F6;
+    color:#E5E7EB;
+    text-align: center;
+    border: 2px solid #E5E7EB;
+    padding: 6px;
+    width: 100px;
+    height:fit-content;
+    border-radius: 10px;
 }
 
 .secondary-text,
@@ -43,40 +64,65 @@ a {
     text-decoration: none;
 }
 
-.section-three {
-    background-color: #E5E7EB;
+.section-two {
+    display: flex;
+    justify-content:space-around;
+    gap: 40px;
+    padding: 40px;
+}
+.text {
+    font-size: 14px;
+    text-align: center;
+    font-weight: 300;
 }
 
- quote,
- .section-two {
+.section-three {
+    background-color: #E5E7EB;
+    padding: 70px;
+    display: flex;
+    justify-content: center;
+}
+
+ quote {
     font-size: 36px;
     color: #1F2937;
     font-weight: 300;
+    font-style: italic;
+    text-align: center;
  }
-
- .section-two,
- p {
+    
+ .info {
     font-weight: 900;
+    color: #1F2937;
+    font-size: 36px;
+    text-align: center;
+    padding: 10px
  }
  
  .section-four {
-    padding: 50px;
+    padding: 70px;
     display: flex;
+    margin: auto;
  }
+
+p { 
+    font-size: 18px;
+    color:#1F2937; 
+    font-weight: bold;
+    text-align:center;
+}
 
  .container {
     background: #3882F6;
     width: 600px;
     border-radius: 10px;
     box-shadow: 2px 4px 16px rgba(0,0,0,.2);
-    padding: 20px;
+    padding: 35px;
     margin: auto;
     display: flex;
-    flex-direction: column;
- }
-
- button {
-    width: 50px;
+    gap: 20px;
+    justify-content: space-between;
+    align-items:center;
  }
 
  .footer {
